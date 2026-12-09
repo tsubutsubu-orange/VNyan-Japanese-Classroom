@@ -192,4 +192,4 @@ VNyan版ワールドに関するお問い合わせは、つぶつぶオレンジ
 つぶつぶオレンジ
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-![Japanese Classroom for VNyan](classroom_preview.webp)
+![Japanese Classroom for VNyan](classroom_preview.png)
